@@ -21,7 +21,7 @@ President of the Board - Wezafon Sp. z o.o. (brand: **Laboratorium Elektroniki**
 Court-Appointed Expert in Digital Forensics & Teleinformatics
 District Court in Tarnobrzeg, Poland
 
-- Web: [laboratorium-elektroniki.pl](https://laboratorium-elektroniki.pl)
+- Web: [laboratoriumelektroniki.pl](https://laboratoriumelektroniki.pl)
 - Facebook: [facebook.com/LaboratoriumElektroniki](https://facebook.com/LaboratoriumElektroniki)
 - GitHub: [github.com/studiogsm](https://github.com/studiogsm)
 
