@@ -1,0 +1,51 @@
+================================================================================
+ Dictionary Merger
+ (c) 2025 Krystian Zarzecki / Laboratorium Elektroniki (Wezafon Sp. z o.o.)
+================================================================================
+
+FORENSIC USE LICENSE
+
+All rights reserved.
+
+This software is provided exclusively for use by authorized forensic
+examiners, court-appointed experts and law enforcement personnel in the
+course of lawful digital forensics work.
+
+PERMITTED USES
+
+  - Use of the unmodified software inside an authorized forensic
+    laboratory, expert opinion preparation, criminal investigation or
+    civil expert proceedings.
+  - Internal evaluation of the software for the above purposes.
+
+PROHIBITED USES
+
+  - Use of the software in connection with unauthorized access to
+    third-party systems, accounts, devices or data.
+  - Use against data or devices for which the user does not have a
+    legal basis (court order, lawful seizure, written owner consent,
+    contractual mandate, applicable statutory authority).
+  - Redistribution, sublicensing, sale, rental or public hosting of
+    the software or any derivative work without prior written consent
+    of the author.
+  - Removal or alteration of the author and laboratory attribution
+    contained in the source code, the binary, the "About" dialog and
+    accompanying documentation.
+
+NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL
+THE AUTHOR OR LABORATORIUM ELEKTRONIKI BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+CONTACT
+
+Krystian Zarzecki
+Laboratorium Elektroniki (Wezafon Sp. z o.o.)
+Web:      https://laboratorium-elektroniki.pl
+GitHub:   https://github.com/studiogsm
+Facebook: https://facebook.com/LaboratoriumElektroniki
+================================================================================
