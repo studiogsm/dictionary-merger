@@ -45,7 +45,7 @@ CONTACT
 
 Krystian Zarzecki
 Laboratorium Elektroniki (Wezafon Sp. z o.o.)
-Web:      https://laboratorium-elektroniki.pl
+Web:      https://laboratoriumelektroniki.pl
 GitHub:   https://github.com/studiogsm
 Facebook: https://facebook.com/LaboratoriumElektroniki
 ================================================================================

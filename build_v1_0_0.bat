@@ -3,7 +3,7 @@ REM ============================================================
 REM  Dictionary Merger - build script
 REM  Version: 1.0.0
 REM  Author : Krystian Zarzecki / Laboratorium Elektroniki
-REM  Web    : https://laboratorium-elektroniki.pl
+REM  Web    : https://laboratoriumelektroniki.pl
 REM ============================================================
 
 setlocal

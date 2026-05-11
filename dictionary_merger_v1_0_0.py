@@ -8,7 +8,7 @@
  Brand    : Laboratorium Elektroniki (Wezafon Sp. z o.o.)
  Role     : Court-Appointed Expert in Digital Forensics & Teleinformatics
             District Court in Tarnobrzeg, Poland
- Web      : https://laboratorium-elektroniki.pl
+ Web      : https://laboratoriumelektroniki.pl
  GitHub   : https://github.com/studiogsm
  Facebook : https://facebook.com/LaboratoriumElektroniki
 --------------------------------------------------------------------------------
@@ -56,7 +56,7 @@ AUTHOR_BRAND  = "Laboratorium Elektroniki"
 AUTHOR_LEGAL  = "Wezafon Sp. z o.o."
 AUTHOR_ROLE   = "Court-Appointed Expert in Digital Forensics & Teleinformatics"
 AUTHOR_COURT  = "District Court in Tarnobrzeg, Poland"
-AUTHOR_WEB    = "https://laboratorium-elektroniki.pl"
+AUTHOR_WEB    = "https://laboratoriumelektroniki.pl"
 AUTHOR_GH     = "https://github.com/studiogsm"
 AUTHOR_FB     = "https://facebook.com/LaboratoriumElektroniki"
 
